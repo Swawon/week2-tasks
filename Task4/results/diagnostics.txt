@@ -1,0 +1,6 @@
+Class distribution (is_premium):
+is_premium
+1    0.655193
+0    0.344807
+
+Condition number: 88.9883
