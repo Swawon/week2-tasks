@@ -1,72 +1,50 @@
-# 📊 Week 2 Tasks – Data Analysis, Processing & Machine Learning
+# OpenCV Fundamentals - Week 1
 
-This repository contains the implementation of **four practical data science and analytics tasks** for Week 2 of the course/project.  
-Each task builds on different aspects of **data processing, analysis, visualization, and modeling** using Python.
-
----
-
-## 📂 Repository Structure
-
-The `week2-tasks` repository is organized into multiple task folders, a mathematics presentation folder, and supporting files.  
-**Task1** contains an NLTK-based Text Analytics application built with Streamlit, along with a `sample_data` directory and a README.  
-**Task2** focuses on data cleaning, schema inference, and feature engineering, including its main Python script, a `sample_data` directory, and a README.  
-**Task3** covers high-performance time series analysis, featuring the main script, example datasets, and a README.  
-**Task4** provides a complete regression and classification analysis on the Diamonds dataset. It includes `diamonds_analysis.py`, a supporting `utils.py` file, a `results` directory with all output metrics and plots (such as regression summaries, RMSE values, feature importance charts, classification accuracy, confusion matrix, correlation matrix, PCA accuracy, and diagnostics), and a presentation. 
-
-**Presentation** folder contains mathematics-related presentations, including `Linear_Algebra` and `Calculus` in PDF
+## 📌 Overview
+This repository contains the code, notes, and research for **OpenCV Fundamentals - Week 1**.  
+The goal of this assignment is to build a solid foundation in OpenCV, covering its core modules, image processing techniques, and practical applications.  
+Both theoretical and practical components are included, with examples in Python using `cv2` and supporting libraries.
 
 ---
 
-## 📝 Task Overview
-
-### **Task 1 – NLTK Text Analytics App**
-- **Goal:** Build an interactive **Streamlit app** for NLP-based text analytics.
-- **Features:**
-  - Tokenization, stopword removal, lemmatization
-  - POS tagging
-  - Frequency analysis, n-gram visualization
-  - Sentiment analysis trend chart
-- **Libraries:** `nltk`, `streamlit`, `matplotlib`, `pandas`
-
----
-
-### **Task 2 – Data Cleaning, Schema Inference, Feature Engineering**
-- **Goal:** Clean messy real-world datasets, normalize schema, and prepare for ML.
-- **Steps:**
-  - Handle missing values & outliers
-  - Convert categorical variables
-  - Perform schema normalization
-  - Generate polynomial & interaction features
+## 📖 Topics Covered
+1. **Introduction to OpenCV** – history, installation, and setup.
+2. **Core Functionality (`core` module)** – matrices, arrays, and utility functions.
+3. **Image Processing (`imgproc` module)** – transformations, filtering, histograms.
+4. **Application Utils (`highgui`, `imgcodecs`, `videoio`)** – display, I/O.
+5. **Camera Calibration & 3D Reconstruction (`calib3d`)** – intrinsic/extrinsic parameters, stereo vision.
+6. **Object Detection (`objdetect`)** – Haar cascades, face detection.
+7. **2D Features Framework (`feature2d`)** – SIFT, ORB, feature matching.
+8. **Deep Neural Networks (`dnn`)** – loading and running pre-trained models.
+9. **Graph API (`gapi`)** – pipeline-based execution.
+10. **Other Modules** – `ml`, `photo`, `stitching`, `video`.
+11. **Theory of Image Processing** – pixels, convolution, edge detection, Fourier transforms.
 
 ---
 
-### **Task 3 – High-Performance Time Series Analysis**
-- **Goal:** Efficiently compute rolling statistics, EWMA, FFT using Pandas & NumPy.
-- **Highlights:**
-  - Benchmark Pandas vs. NumPy striding
-  - Band-pass filtering with FFT
-  - Performance plots for rolling computations
-
----
-
-### **Task 4 – Diamonds Dataset Analysis (Regression & Classification)**
-- **Goal:** Analyze `diamonds` dataset for price prediction and premium classification.
-- **Workflow:**
-  1. Data loading & inspection
-  2. Cleaning (missing values, outliers)
-  3. Feature engineering (volume, codes)
-  4. Scaling numerical features
-  5. Regression (OLS) with polynomial features
-  6. Classification (Logistic Regression)
-  7. PCA-based classification
-  8. Diagnostics (correlation, condition number, class distribution)
-- **Outputs:**
-  - Regression summary & RMSE
-  - Feature importance plots
-  - Confusion matrix
-  - PCA classification accuracy
-  - LaTeX Beamer presentation summarizing challenges, solutions, and results
+## 📜 Exercises Included
+- Loading and displaying images.
+- Reading and writing video streams.
+- Image transformations (resize, rotate, crop).
+- Applying Gaussian blur and edge detection.
+- Drawing shapes and adding text.
+- Capturing and processing webcam feed in real-time.
+- Saving processed videos.
+- Feature detection and matching.
+- Face detection with Haar cascades.
+- Simple DNN-based object detection.
 
 ---
 
 
+
+## ⚙ Installation & Usage
+
+```bash
+git clone https://github.com/Swawon/opencv-week1.git
+cd opencv-week1
+python -m venv venv
+source venv/bin/activate  # Linux/Mac
+venv\Scripts\activate     # Windows
+pip install -r requirements.txt
+jupyter opencv_exercise_notebook.ipynb
